@@ -79,6 +79,14 @@ definition). The table above is the one with a file behind it.
 - **Licence of one component.** KV-Ground is CC-BY-NC-SA; the composition is a report, not a redistributable
   product.
 
+
+## Claim status
+
+`CLAIMS.md` lists every number with its status: **evidenced** (rescored here), **as-recorded** (file exists, cannot be
+recomputed from it), **card-reported** (model card only) or **withdrawn**. Today: C1–C4 are evidenced, C5–C6 are read
+from the recorded file, C7 is as-recorded, C8 is card-reported, and the five-model baseline table is withdrawn because
+its per-item outputs were never published.
+
 ## Reproduce the scoring
 
 ```bash
