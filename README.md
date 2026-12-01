@@ -47,7 +47,7 @@ a reader can re-route offline.
 |---|---|---|---|
 | ScreenSpot-Pro, full set | **85.71 %** (1,355/1,581) | `predictions_v7.json` | thresholds tuned on this benchmark; not a held-out number |
 | real desktop, GAMA-style tasks | **36/40 = 90 %**, JSON 100 %, p50 **5.44 s** / p95 8.06 s | `BH-Language-AI/cua-bench-2026-11` (`cua_40_contabo.json`) | n=40, one Linux/Chrome screen, pseudo-ground-truth (boxes expanded by hand), latency at **2 MP**, not 4 MP |
-| 8B single-shot, 400-item subset | **64.5 %** (258/400) | upstream `eval_s2_4mp400.json` | an earlier 593-item shard reported 65.8 %; the two subsets are not the same items |
+| 8B single-shot, 593-item dev shard | **65.8 %**, 70.8 % with cascade zoom | model card (`lumi-vl-8b-cua`) | card-reported; the 400-item subset run (64.5 %) is kept in `recorded/` because it cannot be rescored |
 | 27B, full set | **71.73 %** (no zoom) / **78.05 %** (+50 % zoom) | `lumi-vl-27b-cua` model card | card-reported; raw predictions are not published for this model |
 
 Two numbers appear on our website and in older cards that we **withdraw here**: 27B at 67.9 %/74.5 % (stale, and
