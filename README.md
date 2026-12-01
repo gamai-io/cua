@@ -91,6 +91,8 @@ One page with all five models and the status of each number: [`docs/MODELS.md`](
   product.
 
 
+Write-up with the same numbers and the caveats in one place: [gamai.io/cua-reproducible](https://gamai.io/cua-reproducible.html).
+
 ## Claim status
 
 `CLAIMS.md` lists every number with its status: **evidenced** (rescored here), **as-recorded** (file exists, cannot be
