@@ -21,7 +21,7 @@ git clone https://github.com/gamai-io/cua && cd cua
 python3 tools/score.py predictions_v7.json          # → n=1581  element-hit 1355/1581 = 85.71%
 ```
 
-That is the whole claim chain: a README number, a predictions file, and a 120-line stdlib scorer. Change any one
+That is the whole claim chain: a README number, a predictions file, and a 108-line stdlib scorer. Change any one
 of the three and the others stop agreeing.
 
 ## What the cascade is
