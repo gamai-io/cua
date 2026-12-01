@@ -48,7 +48,8 @@ a reader can re-route offline.
 | ScreenSpot-Pro, full set | **85.71 %** (1,355/1,581) | `predictions_v7.json` | thresholds tuned on this benchmark; not a held-out number |
 | real desktop, GAMA-style tasks | **36/40 = 90 %**, JSON 100 %, p50 **5.44 s** / p95 8.06 s | `BH-Language-AI/cua-bench-2026-11` (`cua_40_contabo.json`) | n=40, one Linux/Chrome screen, pseudo-ground-truth (boxes expanded by hand), latency at **2 MP**, not 4 MP |
 | 8B single-shot, 593-item dev shard | **65.8 %**, 70.8 % with cascade zoom | model card (`lumi-vl-8b-cua`) | card-reported; the 400-item subset run (64.5 %) is kept in `recorded/` because it cannot be rescored |
-| 27B, full set | **71.73 %** (no zoom) / **78.05 %** (+50 % zoom) | `lumi-vl-27b-cua` model card | card-reported; raw predictions are not published for this model |
+| 27B, full set | **71.73 %** (no zoom) / **78.05 %** (+50 % zoom) | `predictions/sspro_27b_nozoom.jsonl`, `predictions/sspro_27b_zoom50.jsonl` | **evidenced** — 1,581 rows each, `tools/score.py` recomputes both (text 83.01/87.10, icon 53.48/63.41) |
+| Baselines (five models, full set) | Indeed-32B **82.61 %**, GUI-Owl-1.5-32B **81.09 %**, Indeed-8B **80.33 %**, KV-Ground-8B **80.20 %**, Qwen3.5-27B **77.48 %** | `predictions/sspro_*.jsonl` (one file per model, 1,581 rows each) | **evidenced** — same harness, same protocol as ours, every row re-scorable |
 
 Two numbers were withdrawn from our site and older cards on 2026-12-01: 27B at 67.9 %/74.5 % (stale, and it
 understates the model — the card says 71.73/78.05, which the site now shows) and a cascade figure of 83.18 % (no
@@ -76,9 +77,11 @@ One page with all five models and the status of each number: [`docs/MODELS.md`](
   model fails there quietly. The per-app table is where that shows (`fruitloops` 63 %, `macos_common` 71 %).
 - **No multi-monitor or fractional-DPI support.** Coordinates are in the screenshot's own pixel grid; a 125/150 %
   Windows scale applied after capture is untested.
-- **Baselines are card-reported.** The comparison table in `RESULTS.md` (Indeed-32B 82.61 %, GUI-Owl 80.86 %,
-  KV-Ground 80.20 %, Indeed-8B 80.33 %, Qwen3.5-27B 77.48 %) comes from a harness we ran on LUMI-G, but the raw
-  per-item outputs for those runs are not published; they are context, not evidence.
+- **Baselines are now evidenced, with one correction.** The five-model table (Indeed-32B 82.61 %, GUI-Owl-1.5-32B
+  **81.09 %**, Indeed-8B 80.33 %, KV-Ground-8B 80.20 %, Qwen3.5-27B 77.48 %) has one per-item file per model in
+  `predictions/`, each 1,581 rows, each re-scorable with `tools/score.py`. The GUI-Owl figure was **80.86 %** in the
+  old table and is **81.09 %** here; the old value was an aggregate with no file behind it and is withdrawn. A
+  parse failure (GUI-Owl, 1 of 1,581) is stored as `x=-1, y=-1` with `parse_ok: false`, so it counts as a miss.
 - **Licence of one component.** KV-Ground is CC-BY-NC-SA; the composition is a report, not a redistributable
   product.
 
@@ -86,9 +89,10 @@ One page with all five models and the status of each number: [`docs/MODELS.md`](
 ## Claim status
 
 `CLAIMS.md` lists every number with its status: **evidenced** (rescored here), **as-recorded** (file exists, cannot be
-recomputed from it), **card-reported** (model card only) or **withdrawn**. Today: C1–C4 are evidenced, C5–C6 are read
-from the recorded file, C7 is as-recorded, C8 is card-reported, and the five-model baseline table is withdrawn because
-its per-item outputs were never published.
+recomputed from it), **card-reported** (model card only) or **withdrawn**. Today: C1–C4 and **C8–C9 are evidenced**,
+C5–C6 are read from the recorded file, C7 is as-recorded. The five-model baseline table and the 27B no-zoom/zoom pair
+were moved from *card-reported*/*withdrawn* to *evidenced* on 2026-12-01, when the per-item outputs were published
+here under `predictions/`.
 
 ## Reproduce the scoring
 

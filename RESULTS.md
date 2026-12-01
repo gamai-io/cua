@@ -35,11 +35,29 @@ fruitloops 63.16 % (57).
 | JSON validity | **100 %** | same |
 | latency | p50 **5.44 s**, p95 8.06 s | same, at **2 MP** (`LUMI_MAX_PIXELS=2097152`) |
 
+## Baselines on the same 1,581 items (evidenced 2026-12-01)
+
+Same harness, same protocol, same annotations. One per-item file per model in `predictions/`; each row has `x`, `y`,
+`bbox`, `img_size` and `correct`, so `tools/score.py` reproduces the number without trusting us.
+
+| model | element-hit | text | icon | file |
+|---|---|---|---|---|
+| `intelligence-indeed/Indeed-UI-32B` | **82.61 %** (1,306) | 90.48 % | 69.87 % | `predictions/sspro_indeed-ui-32b.jsonl` |
+| `mPLUG/GUI-Owl-1.5-32B-Instruct` | **81.09 %** (1,282) | 89.56 % | 67.38 % | `predictions/sspro_gui-owl-1-5-32b.jsonl` |
+| `intelligence-indeed/Indeed-UI-8B` | **80.33 %** (1,270) | 89.15 % | 66.06 % | `predictions/sspro_indeed-ui-8b.jsonl` |
+| `vocaela/KV-Ground-8B-BaseGuiOwl1.5` | **80.20 %** (1,268) | 89.25 % | 65.56 % | `predictions/sspro_kv-ground-8b.jsonl` |
+| `Qwen/Qwen3.5-27B` (stock) | **77.48 %** (1,225) | 86.49 % | 62.91 % | `predictions/sspro_qwen3-5-27b-stock.jsonl` |
+| our 27B, no zoom / +50 % zoom | **71.73 %** / **78.05 %** | 83.01 / 87.10 | 53.48 / 63.41 | `predictions/sspro_27b_nozoom.jsonl`, `sspro_27b_zoom50.jsonl` |
+
+GUI-Owl was **80.86 %** in the earlier aggregate; the per-item file says 81.09 %, so the old figure is withdrawn.
+Its single parse failure is stored as `x=-1, y=-1` with `parse_ok: false` and counts as a miss.
+
 ## Withdrawn
 
-- 27B "67.9 % / 74.5 %" — stale; the model card reports 71.73 % / 78.05 % on the full 1,581.
+- 27B "67.9 % / 74.5 %" — stale; the model card reports 71.73 % / 78.05 % on the full 1,581, now with per-item files.
 - cascade "83.18 %" — no predictions file, no definition.
 - "stock base 65.2 %" — a vendor figure, not a run of ours.
+- baseline "GUI-Owl 80.86 %" — replaced by the re-scorable 81.09 % above.
 
 ## Provenance
 
