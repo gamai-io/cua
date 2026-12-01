@@ -63,6 +63,8 @@ definition). The table above is the one with a file behind it.
 | `BH-Language-AI/lumi-vl-8b-cua` | 8B fine-tune (base `Qwen3.5-9B`; the "8b" in the name is historical) | 64.5 % on 400 items | HF |
 | `BH-Language-AI/bh-vision-1-8b` | Bosnian document VLM | 58.6 % on 87 real docs | HF |
 
+One page with all five models and the status of each number: [`docs/MODELS.md`](docs/MODELS.md).
+
 ## What this does not do
 
 - **Not a held-out number.** Thresholds were tuned on ScreenSpot-Pro; treat 85.71 % as the best-case configuration,
