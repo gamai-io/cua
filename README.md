@@ -50,9 +50,10 @@ a reader can re-route offline.
 | 8B single-shot, 593-item dev shard | **65.8 %**, 70.8 % with cascade zoom | model card (`lumi-vl-8b-cua`) | card-reported; the 400-item subset run (64.5 %) is kept in `recorded/` because it cannot be rescored |
 | 27B, full set | **71.73 %** (no zoom) / **78.05 %** (+50 % zoom) | `lumi-vl-27b-cua` model card | card-reported; raw predictions are not published for this model |
 
-Two numbers appear on our website and in older cards that we **withdraw here**: 27B at 67.9 %/74.5 % (stale, and
-it understates the model — the card says 71.73/78.05) and a cascade figure of 83.18 % (no artefact, no
-definition). The table above is the one with a file behind it.
+Two numbers were withdrawn from our site and older cards on 2026-12-01: 27B at 67.9 %/74.5 % (stale, and it
+understates the model — the card says 71.73/78.05, which the site now shows) and a cascade figure of 83.18 % (no
+artefact, no definition). If you find either one still on a page, it is a stale copy: the table above is the one
+with a file behind it.
 
 ## Models
 
