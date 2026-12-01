@@ -1,5 +1,7 @@
 # CUA — click-level GUI grounding, with a reproducible 85.71 % on ScreenSpot-Pro
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732632.svg)](https://doi.org/10.5281/zenodo.24732632)
+
 Our best measured result in this portfolio, and the only one in the whole line that a stranger can recompute in
 one command from shipped data: **1,355 of 1,581** ScreenSpot-Pro items, **85.71 % element-hit**, zero parse
 errors, text **92.9 %**, icons **74.0 %**.
