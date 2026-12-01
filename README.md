@@ -9,6 +9,8 @@ point on one screenshot for one instruction.
 
 ## The number
 
+**Archived with a DOI:** [10.5281/zenodo.24728505](https://doi.org/10.5281/zenodo.24728505) — the predictions bundle, the scorer, `CLAIMS.md` and the per-app chart, Apache-2.0, 627 KB.
+
 | claim | value | source | how it was checked |
 |---|---|---|---|
 | **C1** element-hit, ScreenSpot-Pro, all 1,581 | **85.71 %** (1,355/1,581) | `predictions_v7.json`, `RESULTS.md` | `python3 tools/score.py predictions_v7.json` recomputes point-in-box for every row and compares it with the stored `correct` flag: **1,581/1,581 agree** |

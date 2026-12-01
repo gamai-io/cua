@@ -1,5 +1,7 @@
 # Claims, and what backs each one
 
+Archived bundle: DOI [10.5281/zenodo.24728505](https://doi.org/10.5281/zenodo.24728505) (concept 10.5281/zenodo.24728504) — the files below, plus `SHA256SUMS.json`.
+
 Every number that appears in the README, on the website or in a model card is listed here with its status. The
 status is not a judgement of the model; it is a statement about what a stranger can do with the artefact.
 
