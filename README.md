@@ -130,3 +130,12 @@ https://github.com/gamai-io/cua
 
 Licence: Apache-2.0 for the code and this text. Model weights keep their own licences (see the model cards); the
 ScreenSpot-Pro annotations belong to their authors and are not redistributed here — only our predictions.
+
+## Links
+
+- Site — https://gamai.io
+- GitHub — https://github.com/gamai-io
+- Models and datasets — https://huggingface.co/BH-Language-AI
+- Writing — https://dev.to/renatoschustdot
+- X — https://x.com/gamai_io
+- LinkedIn — https://www.linkedin.com/company/gamai-io/
