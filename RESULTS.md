@@ -1,5 +1,10 @@
 # Results
 
+**Official listing.** Submitted to the ScreenSpot-Pro team; the entry is `GAMA-Cascade` on the
+[official leaderboard](https://gui-agent.github.io/grounding-leaderboard). Their results file
+(`gui-agent/grounding-leaderboard/results/screenspot_pro.json`) records avg **0.85705**, text **0.92938**,
+icon **0.74007** — the same three numbers this repository re-derives.
+
 All values below are produced by `tools/score.py` from `predictions_v7.json` (1,581 rows), except where a row says
 "card-reported". Re-run it before quoting anything.
 
