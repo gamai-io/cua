@@ -11,6 +11,11 @@ point on one screenshot for one instruction.
 
 ## The number
 
+**On the official leaderboard.** The result was submitted to the ScreenSpot-Pro team and is listed as
+`GAMA-Cascade` on the [official leaderboard](https://gui-agent.github.io/grounding-leaderboard) — their data file
+(`results/screenspot_pro.json`) records avg **0.85705**, text **0.92938**, icon **0.74007**, which matches the
+numbers below. The leaderboard runs the same harness; the predictions here are what it was computed from.
+
 **Archived with a DOI:** [10.5281/zenodo.24728505](https://doi.org/10.5281/zenodo.24728505) — the predictions bundle, the scorer, `CLAIMS.md` and the per-app chart, Apache-2.0, 627 KB.
 
 | claim | value | source | how it was checked |

@@ -7,7 +7,7 @@ status is not a judgement of the model; it is a statement about what a stranger 
 
 | # | claim | value | artefact | status |
 |---|---|---|---|---|
-| C1 | element-hit, ScreenSpot-Pro, full set | **85.71 %** (1,355/1,581) | `predictions_v7.json` + `tools/score.py` | **evidenced** — rescored here, stored flags agree 1,581/1,581 |
+| C1 | element-hit, ScreenSpot-Pro, full set | **85.71 %** (1,355/1,581) | `predictions_v7.json` + `tools/score.py`; listed as `GAMA-Cascade` on the [official leaderboard](https://gui-agent.github.io/grounding-leaderboard) (their file: avg 0.85705) | **evidenced** — rescored here, and independently recorded by the benchmark's own team |
 | C2 | text targets | **92.9 %** (908/977) | same | **evidenced** |
 | C3 | icon targets | **74.0 %** (447/604) | same | **evidenced** |
 | C4 | real desktop, 40 tasks | **36/40 = 90.0 %** | `predictions_realscreen_40.json` + `tools/score.py` (rows converted from `cua_40_contabo.json` on HF) | **evidenced** — pixel-space points and boxes, rescored here |
