@@ -121,6 +121,17 @@ python3 tools/score.py predictions_v7.json --json out.json
 `tools/score.py` is stdlib-only and refuses to print a rate below `--min-n` (it prints `n too small`), because a
 per-app percentage on 4 items is not a fact.
 
+The three files that hold the numbers — this README, `RESULTS.md`, `CLAIMS.md` — are checked against the artefacts,
+not just against each other:
+
+```bash
+python3 -m unittest discover -s tests -v      # stdlib only, no network
+```
+
+`tests/test_claims.py` re-scores all nine per-item files, asserts the hits, the per-app and per-source tables, the
+provenance byte size and that no stored `correct` flag disagrees with its box, then fails if the text above no
+longer says what the files produce. CI (`.github/workflows/ci.yml`) runs the same command.
+
 ## Cite
 
 ```
