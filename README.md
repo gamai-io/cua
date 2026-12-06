@@ -1,6 +1,11 @@
 # CUA — click-level GUI grounding, with a reproducible 85.71 % on ScreenSpot-Pro
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732632.svg)](https://doi.org/10.5281/zenodo.24732632)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732631.svg)](https://doi.org/10.5281/zenodo.24732631)
+
+> The badge is the **concept DOI** — it always lands on the newest version. Current record: **v1.2.0**,
+> [10.5281/zenodo.24899989](https://doi.org/10.5281/zenodo.24899989) — it adds `cascade_repo/`
+> (the decision rule, `run_cascade.py --selftest`, `verify_all.py` and seven per-item component files
+> of 1,581 rows each) so that every number below is checkable from the archive alone.
 
 Our best measured result in this portfolio, and the only one in the whole line that a stranger can recompute in
 one command from shipped data: **1,355 of 1,581** ScreenSpot-Pro items, **85.71 % element-hit**, zero parse

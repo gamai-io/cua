@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, cite it as below."
 title: "cua — ScreenSpot-Pro GUI grounding, 1,355/1,581 (85.71 %) with per-item predictions"
-version: "1.0.0"
-date-released: 2026-12-01
+version: "1.2.0"
+date-released: 2026-12-06
 authors:
   - family-names: "Šuster"
     given-names: "Renato"
@@ -17,4 +17,6 @@ keywords:
   - AI agents
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24732632
+    value: 10.5281/zenodo.24899989
+  - type: doi
+    value: 10.5281/zenodo.24732631
