@@ -66,7 +66,8 @@ a reader can re-route offline.
 |---|---|---|---|
 | ScreenSpot-Pro, full set | **85.71 %** (1,355/1,581) | `predictions_v7.json` | thresholds tuned on this benchmark; not a held-out number |
 | real desktop, GAMA-style tasks | **36/40 = 90 %**, JSON 100 %, p50 **5.44 s** / p95 8.06 s | `BH-Language-AI/cua-bench-2026-11` (`cua_40_contabo.json`) | n=40, one Linux/Chrome screen, pseudo-ground-truth (boxes expanded by hand), latency at **2 MP**, not 4 MP |
-| 8B single-shot, 593-item dev shard | **65.8 %**, 70.8 % with cascade zoom | model card (`lumi-vl-8b-cua`) | card-reported; the 400-item subset run (64.5 %) is kept in `recorded/` because it cannot be rescored |
+| 8B single-shot, full 1,581 (official protocol) | **36.12 %** (64.81 % of parsable outputs; 44.3 % of generations unparsable) | HF `gama-cascade-sspro/predictions/8b_native_1581.clean.jsonl` + `8b_native_1581.summary.json` | evidenced rate; scorer re-derives it |
+| 8B, 593-item dev shard (model-specific prompt) | 65.8 % single-shot, 70.8 % with cascade zoom | model card (`lumi-vl-8b-cua`) | dev shard, not the official protocol; **70.8 % is withdrawn**, 65.8 % is card-reported |
 | 27B, full set | **71.73 %** (no zoom) / **78.05 %** (+50 % zoom) | `predictions/sspro_27b_nozoom.jsonl`, `predictions/sspro_27b_zoom50.jsonl` | **evidenced** — 1,581 rows each, `tools/score.py` recomputes both (text 83.01/87.10, icon 53.48/63.41) |
 | Baselines (five models, full set) | Indeed-32B **82.61 %**, GUI-Owl-1.5-32B **81.09 %**, Indeed-8B **80.33 %**, KV-Ground-8B **80.20 %**, Qwen3.5-27B **77.48 %** | `predictions/sspro_*.jsonl` (one file per model, 1,581 rows each) | **evidenced** — same harness, same protocol as ours, every row re-scorable |
 
