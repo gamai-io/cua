@@ -7,7 +7,7 @@ authors:
   - family-names: "Šuster"
     given-names: "Renato"
     affiliation: "GAMA TRADE d.o.o., Bosnia and Herzegovina"
-license: MIT
+license: Apache-2.0
 repository-code: "https://github.com/gamai-io/cua"
 url: "https://gamai.io/benchmarks"
 keywords:

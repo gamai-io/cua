@@ -14,6 +14,8 @@ errors, text **92.9 %**, icons **74.0 %**.
 This repository is the evidence locker and the model index for that result. It is not an agent: it predicts one
 point on one screenshot for one instruction.
 
+**Runtime/protocol counterpart:** **[gamai-io/gama-cua](https://github.com/gamai-io/gama-cua)** — HC/2 daemon, verified desktop actions over MCP with hash-chained receipts, unified protocol (`PROTOCOL.md`) and the same grounding evidence alongside the runtime.
+
 ## The number
 
 **On the official leaderboard.** The result was submitted to the ScreenSpot-Pro team and is listed as
