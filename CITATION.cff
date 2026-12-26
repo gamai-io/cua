@@ -6,6 +6,7 @@ date-released: 2026-12-06
 authors:
   - family-names: "Šuster"
     given-names: "Renato"
+    orcid: "https://orcid.org/0009-0007-2572-9841"
     affiliation: "GAMA TRADE d.o.o., Bosnia and Herzegovina"
 license: Apache-2.0
 repository-code: "https://github.com/gamai-io/cua"
