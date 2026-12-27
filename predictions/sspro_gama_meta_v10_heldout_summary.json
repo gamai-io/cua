@@ -1,0 +1,123 @@
+{
+  "protocol": "Held-out by application. Model selection/thresholds/features frozen; test application labels never used for training or feature construction. Main full-benchmark estimate: 5-fold GroupKFold by application (each fold holds out whole applications; candidate accuracy features computed only on training fold). Strict single pre-registered split: top-8 application sha256(\"sspro-heldout-20261227:\"+app).",
+  "single_heldout_split": {
+    "seed_rule": "sha256(sspro-heldout-20261227:<app>), top 8 apps held out",
+    "heldout_apps": [
+      "android_studio",
+      "fruitloops",
+      "linux_common",
+      "matlab",
+      "premiere",
+      "pycharm",
+      "vmware",
+      "word"
+    ],
+    "train_apps": [
+      "autocad",
+      "blender",
+      "davinci",
+      "eviews",
+      "excel",
+      "illustrator",
+      "inventor",
+      "macos_common",
+      "origin",
+      "photoshop",
+      "powerpoint",
+      "quartus",
+      "solidworks",
+      "stata",
+      "unreal_engine",
+      "vivado",
+      "vscode",
+      "windows_common"
+    ],
+    "n_items": 535,
+    "correct": 474,
+    "acc": 0.885981,
+    "picks": {
+      "indeed32": 53,
+      "kv8": 55,
+      "indeed8": 121,
+      "kvt3": 28,
+      "our27_zoom": 12,
+      "qwen35stock": 73,
+      "guiowl32": 32,
+      "our27_nozoom": 49,
+      "kvt2": 59,
+      "kvt4": 15,
+      "fresh_t2": 7,
+      "cascade": 6,
+      "kvt1": 21,
+      "fresh_t2_439": 4
+    },
+    "baselines_same_535_items": {
+      "kv_ground_v2_t4": {
+        "correct": 473,
+        "n": 535,
+        "acc": 0.884112
+      },
+      "gama_cascade": {
+        "correct": 462,
+        "n": 535,
+        "acc": 0.863551
+      }
+    }
+  },
+  "group5_oof": {
+    "n": 1581,
+    "correct": 1405,
+    "acc": 0.888678,
+    "picks": {
+      "indeed32": 355,
+      "kv8": 129,
+      "qwen35stock": 170,
+      "kvt3": 70,
+      "indeed8": 215,
+      "fresh_t2": 14,
+      "kvt4": 53,
+      "guiowl32": 147,
+      "kvt2": 166,
+      "our27_nozoom": 97,
+      "our27_zoom": 25,
+      "kvt1": 92,
+      "cascade": 24,
+      "fresh_t2_439": 24
+    }
+  },
+  "slices": {
+    "overall": [
+      88.87,
+      1581
+    ],
+    "OS": [
+      85.71,
+      196
+    ],
+    "illustrator": [
+      83.87,
+      31
+    ],
+    "inventor": [
+      91.43,
+      70
+    ],
+    "macos_common": [
+      86.15,
+      65
+    ],
+    "origin": [
+      67.74,
+      62
+    ],
+    "quartus": [
+      86.67,
+      45
+    ],
+    "unreal_engine": [
+      91.43,
+      35
+    ]
+  },
+  "note": "Uses public per-item predictions from other models (incl. KV-Ground-V2 T1-T4) as candidates; our selector is trained/evaluated with application-level holdout only. Not a blind test on a private benchmark; ScreenSpot-Pro labels are public."
+}
