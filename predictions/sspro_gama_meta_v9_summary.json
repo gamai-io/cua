@@ -1,0 +1,53 @@
+{
+  "method": "GAMA-MetaSelector-v9 (HistGradientBoosting over 13 public/model candidate points, including GAMA-Cascade v7 and KV-Ground-V2 T1-T4 + fresh T2 on 140-item subset)",
+  "n": 1581,
+  "correct_oof": 1429,
+  "acc_oof": 0.903858,
+  "picks": {
+    "indeed32": 133,
+    "qwen35stock": 183,
+    "cascade": 90,
+    "our27_zoom": 139,
+    "kvt2": 143,
+    "kvt3": 124,
+    "guiowl32": 144,
+    "our27_nozoom": 91,
+    "kv8": 179,
+    "kvt4": 125,
+    "indeed8": 138,
+    "kvt1": 81,
+    "fresh_t2": 11
+  },
+  "note": "5-fold out-of-fold on ScreenSpot-Pro; tuned on benchmark (not held-out); uses public model predictions as candidates.",
+  "cv_group_application": {
+    "correct": 1399,
+    "n": 1581,
+    "acc": 0.884883
+  },
+  "cv_group_platform": {
+    "correct": 1397,
+    "n": 1581,
+    "acc": 0.883618
+  },
+  "cv_kfold_seed1": {
+    "correct": 1426,
+    "n": 1581,
+    "acc": 0.901961
+  },
+  "candidate_models": [
+    "GAMA-Cascade v7",
+    "Indeed-UI-32B",
+    "Indeed-UI-8B",
+    "GUI-Owl-1.5-32B",
+    "KV-Ground-8B",
+    "Qwen3.5-27B stock",
+    "GAMA-27B-LoRA nozoom",
+    "GAMA-27B-LoRA zoom50",
+    "KV-Ground-V2 T1",
+    "KV-Ground-V2 T2",
+    "KV-Ground-V2 T3",
+    "KV-Ground-V2 T4 (public predictions)",
+    "KV-Ground-V2 fresh T2 on 140-item subset"
+  ],
+  "model": "HistGradientBoostingClassifier(max_iter=60,max_depth=4,learning_rate=0.08,random_state=0), candidate-level classifier + argmax per item"
+}
